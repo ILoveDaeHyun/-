@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>키위게임</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="glass-card">
+                <h1>키위게임 🥝</h1>
+                <p>드래그하여 합이 10이 되는 과일들을 찾아보세요!</p>
+                <div class="instructions">
+                    <div class="instruction-item">가로, 세로 드래그 가능</div>
+                    <div class="instruction-item">선택한 숫자들의 합이 딱 10이 되어야 합니다.</div>
+                    <div class="instruction-item">제한 시간 120초! 최고 점수에 도전하세요.</div>
+                </div>
+                <button id="start-btn" class="primary-btn">게임 시작</button>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <header class="game-header glass-card">
+                <div class="stat-box">
+                    <span class="label">점수</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat-box timer-box">
+                    <span class="label">남은 시간</span>
+                    <span id="timer">120</span>
+                </div>
+            </header>
+            
+            <div class="board-container glass-card">
+                <div id="game-board"></div>
+                <div id="selection-box"></div>
+            </div>
+        </div>
+
+        <!-- End Screen -->
+        <div id="end-screen" class="screen">
+            <div class="glass-card">
+                <h2>게임 종료!</h2>
+                <div class="final-score">
+                    <span class="label">최종 점수</span>
+                    <span id="final-score">0</span>
+                </div>
+                <button id="restart-btn" class="primary-btn">다시 하기</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
